@@ -1,0 +1,90 @@
+/* 颜色变量 */
+:root {
+    --primary: #4e73df;
+    --primary-light: #6fa3f5;
+    --primary-dark: #2e59d9;
+    
+    --success: #1cc88a;
+    --success-light: #2dd59a;
+    --success-dark: #169b6b;
+    
+    --info: #36b9cc;
+    --info-light: #54c7d8;
+    --info-dark: #2a96a5;
+    
+    --warning: #f6c23e;
+    --warning-light: #f7cf5c;
+    --warning-dark: #dda20a;
+    
+    --danger: #e74a3b;
+    --danger-light: #ed6357;
+    --danger-dark: #c62718;
+    
+    --secondary: #858796;
+    --secondary-light: #9b9dad;
+    --secondary-dark: #6b6d7d;
+    
+    --light: #f8f9fc;
+    --dark: #5a5c69;
+    
+    --gray-100: #f8f9fc;
+    --gray-200: #eaecf4;
+    --gray-300: #dddfeb;
+    --gray-400: #d1d3e2;
+    --gray-500: #b7b9cc;
+    --gray-600: #858796;
+    --gray-700: #6e707e;
+    --gray-800: #5a5c69;
+    --gray-900: #3a3b45;
+    
+    --white: #fff;
+    --black: #000;
+  }
+  
+  /* 字体变量 */
+  :root {
+    --font-family-sans-serif: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    --font-family-monospace: SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+    
+    --font-size-base: 1rem;
+    --font-size-lg: 1.25rem;
+    --font-size-sm: 0.875rem;
+    
+    --font-weight-light: 300;
+    --font-weight-normal: 400;
+    --font-weight-bold: 700;
+    
+    --line-height-base: 1.5;
+    --line-height-sm: 1.25;
+    --line-height-lg: 2;
+  }
+  
+  /* 间距变量 */
+  :root {
+    --spacer: 1rem;
+    --spacer-2: calc(var(--spacer) * 0.5);
+    --spacer-3: calc(var(--spacer) * 1.5);
+    --spacer-4: calc(var(--spacer) * 3);
+    
+    --border-radius: 0.35rem;
+    --border-radius-lg: 0.5rem;
+    --border-radius-sm: 0.25rem;
+    
+    --border-width: 1px;
+    --border-color: #e3e6f0;
+  }
+  
+  /* 阴影变量 */
+  :root {
+    --box-shadow-sm: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    --box-shadow: 0 0.15rem 1.75rem 0 rgba(58, 59, 69, 0.15);
+    --box-shadow-lg: 0 1rem 3rem rgba(0, 0, 0, 0.175);
+  }
+  
+  /* 过渡变量 */
+  :root {
+    --transition-base: all 0.3s ease-in-out;
+    --transition-fade: opacity 0.15s linear;
+    --transition-collapse: height 0.35s ease;
+  }
+  
